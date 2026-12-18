@@ -71,7 +71,7 @@
   <section id="robotic-fish" data-reveal>
     <div class="section-label">// 02 · project</div>
     <div class="section-heading">SMA Robotic Fish <span class="muted">· biomimetic actuator design</span></div>
-    <div class="section-sub">Proposal · University of Southern California</div>
+    <div class="section-sub">University of Southern California</div>
 
     <div class="stat-row">
       <div class="stat-cell" data-reveal-child style="--d:0ms;">
@@ -79,33 +79,37 @@
         <div class="stat-num">40<span class="unit">cm</span></div>
       </div>
       <div class="stat-cell" data-reveal-child style="--d:60ms;">
-        <div class="stat-cap">Target swim speed</div>
-        <div class="stat-num">0.2<span class="unit">m/s</span></div>
-        <div class="stat-label">0.5 body lengths / s</div>
+        <div class="stat-cap">Tail-beat frequency</div>
+        <div class="stat-num">1.2<span class="unit">Hz</span></div>
+        <div class="stat-label">12x increase from 0.10 Hz</div>
       </div>
       <div class="stat-cell" data-reveal-child style="--d:110ms;">
-        <div class="stat-cap">Actuator</div>
-        <div class="stat-num">Nitinol</div>
-        <div class="stat-label">Shape memory alloy</div>
+        <div class="stat-cap">Submersion test</div>
+        <div class="stat-num">2<span class="unit">hr</span></div>
+        <div class="stat-label">Watertight, sealed head</div>
       </div>
     </div>
 
     <div class="spec-table">
       <div class="spec-row" data-reveal-child style="--d:0ms;">
         <div class="spec-key">Actuation</div>
-        <div class="spec-val">Parallel-bundled Nitinol wire actuators, producing large-amplitude caudal-fin motion.</div>
+        <div class="spec-val">Opposing Nitinol wires on either side of an aluminum spine bend the tail back and forth, switched by an ESP32 across six MOSFET channels and powered by a 12V NiMH pack.</div>
       </div>
       <div class="spec-row" data-reveal-child style="--d:50ms;">
-        <div class="spec-key">Spine</div>
-        <div class="spec-val">Passive leaf-spring (spring steel) spine for elastic recovery between actuation cycles.</div>
+        <div class="spec-key">Hull &amp; tail</div>
+        <div class="spec-val">3D-printed PETG hull shaped from bluefin tuna body ratios and epoxy-coated. Tail and fins cast as one piece from Ecoflex silicone in a 3D-printed mould, with fins coated in Smooth-Sil to stiffen them.</div>
       </div>
       <div class="spec-row" data-reveal-child style="--d:90ms;">
-        <div class="spec-key">Testing plan</div>
-        <div class="spec-val">Stationary thrust testing, video-based tail displacement and velocity measurement, power consumption / cost-of-transport evaluation against prior small-scale SMA fish.</div>
+        <div class="spec-key">Cooling</div>
+        <div class="spec-val">Tail cavity filled with silicone oil to cool the Nitinol wires faster between strokes, letting tail-beat frequency climb twelvefold from 0.10 Hz to the 1.20 Hz target.</div>
       </div>
       <div class="spec-row" data-reveal-child style="--d:120ms;">
-        <div class="spec-key">Objective</div>
-        <div class="spec-val">Determine whether scaling up an SMA-driven platform can exceed 0.2 m/s forward swimming speed while keeping SMA's mechanical simplicity and silent operation.</div>
+        <div class="spec-key">Testing</div>
+        <div class="spec-val">Tail deflection and beat frequency measured by video tracking in both air and oil. Sealed head stayed watertight through a 2-hour submersion test.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:145ms;">
+        <div class="spec-key">Key finding</div>
+        <div class="spec-val">Modeling how the wires heat and cool showed that heat dissipation, not actuator force, is what limits how fast an SMA-driven fish can swim.</div>
       </div>
     </div>
   </section>
@@ -174,29 +178,39 @@
     <div class="section-heading">More Projects</div>
     <div class="more-grid">
       <div class="more-row" data-reveal-child style="--d:0ms;">
-        <div class="more-title">Trumpet Mouthpiece Design Study</div>
-        <div class="more-desc">Senior project investigating how mouthpiece geometry and material (3D-printed vs. brass-machined) affect airflow behavior and acoustic performance. [Methodology and findings — add once finalized.]</div>
-        <div class="more-tags"><span>Acoustics</span><span>3D Printing</span><span>Senior Design</span></div>
-      </div>
-      <div class="more-row" data-reveal-child style="--d:60ms;">
         <div class="more-title">Stack-Off Loop Organiser</div>
-        <div class="more-desc">A tool built using Excel, Python, AutoCAD, and BoxLogix. [Add a sentence on the specific problem it solved.]</div>
-        <div class="more-tags"><span>Excel</span><span>Python</span><span>AutoCAD</span><span>BoxLogix</span></div>
+        <div class="more-desc">Automated box sorter that improves palletising efficiency and cuts backups in the sealer room by routing product codes to separate loop sections. Used Excel analysis of product-code frequency to size pallets, a daily Python script to automate it, and AutoCAD drafts for section placement by shift box volume.</div>
+        <div class="more-tags"><span>Excel</span><span>Python</span><span>AutoCAD</span></div>
       </div>
-      <div class="more-row" data-reveal-child style="--d:110ms;">
-        <div class="more-title">Legged Robot Impact Attenuation</div>
-        <div class="more-desc">Group study of impact attenuation in a legged robot using open-loop servo trajectories. Contributed the discussion, conclusions, and research sections of the team's executive summary and presentation.</div>
-        <div class="more-tags"><span>Robotics</span><span>Servo Control</span></div>
+      <div class="more-row" data-reveal-child style="--d:55ms;">
+        <div class="more-title">Jacking Bar Mount</div>
+        <div class="more-desc">Reinforced mount that supports a Jacking Bar during lifting, waterjet-cut from 6061 aluminum at 0.25 lb. Rated to support over 1,000 lb with a 2.3 factor of safety. Designed and visualized in NX, refined with FEA, and attached to an SCR25 with fasteners.</div>
+        <div class="more-tags"><span>NX</span><span>FEA</span><span>Waterjet Cutting</span></div>
       </div>
-      <div class="more-row" data-reveal-child style="--d:150ms;">
-        <div class="more-title">Go-Kart Steering Design</div>
-        <div class="more-desc">Kinematic design work on a go-kart steering system in Siemens NX — troubleshot kinematic assembly constraints to get the steering geometry working correctly.</div>
-        <div class="more-tags"><span>Siemens NX</span><span>Kinematics</span></div>
+      <div class="more-row" data-reveal-child style="--d:100ms;">
+        <div class="more-title">Smart Knee Brace</div>
+        <div class="more-desc">Corrective knee brace built in 48 hours at a Biomedical Make-A-Thon that alerts users to poor exercise form, with an attachable vibrating module for scar tissue and pain relief. Adapted a commercial knee brace with 3D-printed, sewn-on housings for an accelerometer, Arduino, motor driver, and vibrating disk motor.</div>
+        <div class="more-tags"><span>Arduino</span><span>NX</span><span>3D Printing</span></div>
       </div>
-      <div class="more-row" data-reveal-child style="--d:185ms;">
-        <div class="more-title">Materials Testing of Brass and Aluminum</div>
-        <div class="more-desc">MASC 310 research poster covering tensile, shear, and Vickers hardness testing of brass and aluminum, built from the lab's own data.</div>
-        <div class="more-tags"><span>Materials Science</span><span>Mechanical Testing</span></div>
+      <div class="more-row" data-reveal-child style="--d:140ms;">
+        <div class="more-title">DanceCam</div>
+        <div class="more-desc">Robotic camera that autonomously tracks a dancer across three axes for dynamic framing, paired with a mobile app for recording and music playback. Built on a SolidWorks-designed base and vertical support running on Mecanum wheels, controlled by a Raspberry Pi.</div>
+        <div class="more-tags"><span>SolidWorks</span><span>Raspberry Pi</span><span>Robotics</span></div>
+      </div>
+      <div class="more-row" data-reveal-child style="--d:175ms;">
+        <div class="more-title">Tensegrity Table</div>
+        <div class="more-desc">Study of how tension and compression keep a table stable, built to support over 500 lb while looking like it's floating. Involved CAD-based lumber prep, eye bolt installation, and wire tensioning with a swaging tool, refined over more than 50 iterations.</div>
+        <div class="more-tags"><span>CAD</span><span>Tensegrity</span><span>Woodworking</span></div>
+      </div>
+      <div class="more-row" data-reveal-child style="--d:205ms;">
+        <div class="more-title">AutoChord</div>
+        <div class="more-desc">Guitar neck attachment that automates left-hand chord placement, paired with a companion app for song selection, fitting most commercial acoustic guitars up to the 7th fret. Designed in NX and SolidWorks with a six-linear-slide rail driven by a stepper motor and electromagnet-controlled mechanical fingers.</div>
+        <div class="more-tags"><span>NX</span><span>SolidWorks</span><span>Mechatronics</span></div>
+      </div>
+      <div class="more-row" data-reveal-child style="--d:230ms;">
+        <div class="more-title">Robotic Leg Impact Attenuation</div>
+        <div class="more-desc">Hobby-servo robotic leg study of impact reduction through simulated compliant motion, without physical springs or dampers, reaching a 40 to 48 percent reduction in peak body acceleration in controlled drop tests. Modeled virtual spring-damper joints in MATLAB/Simulink and validated with drop tests from 0.10 m and 0.24 m while logging IMU data.</div>
+        <div class="more-tags"><span>MATLAB/Simulink</span><span>Controls</span><span>Testing</span></div>
       </div>
     </div>
   </section>
