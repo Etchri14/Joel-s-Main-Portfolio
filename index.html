@@ -6,9 +6,11 @@
 <title>Joel Etchri — Mechanical Engineer</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<!-- Loads the <model-viewer> web component used in the "Lifting Device" section below.
-     Harmless to leave in even before you add a model file. -->
-<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<!-- Maps the bare "three" import used by the vendored GLTFLoader/OrbitControls
+     files to the local copy below, so the 3D viewer never depends on a CDN. -->
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js" } }
+</script>
 </head>
 <body>
 
@@ -72,6 +74,13 @@
     <div class="section-label">// 02 · project</div>
     <div class="section-heading">SMA Robotic Fish <span class="muted">· biomimetic actuator design</span></div>
     <div class="section-sub">University of Southern California</div>
+
+    <div class="viewer-wrap">
+      <div class="fish-viewer-wrap fish-viewer">
+        <canvas></canvas>
+        <button class="explode-toggle" type="button" aria-pressed="false">Exploded View</button>
+      </div>
+    </div>
 
     <div class="stat-row">
       <div class="stat-cell" data-reveal-child style="--d:0ms;">
@@ -141,13 +150,6 @@
     <div class="section-label">// 04 · project</div>
     <div class="section-heading">Lifting Device <span class="accent">· thread roller heads</span></div>
     <div class="section-sub">ENGR 395A · Parker Hannifin, Hydraulic Actuator Division, Corona, CA</div>
-
-    <div class="viewer-wrap">
-      <!-- Once you have a .glb/.gltf export of the lifting device, drop it in a /models folder
-           and uncomment the line below (then delete the .viewer-note div). -->
-      <!-- <model-viewer src="models/lifting-device.glb" camera-controls auto-rotate shadow-intensity="1" style="background:transparent;"></model-viewer> -->
-      <div class="viewer-note">Interactive 3D model placeholder — export your CAD model as .glb (Siemens NX → STEP → convert, or export directly if your CAD tool supports glTF) and I'll wire it in here with rotate/zoom controls.</div>
-    </div>
 
     <div class="stat-row">
       <div class="stat-cell" data-reveal-child style="--d:0ms;">
@@ -280,6 +282,11 @@
     revealTargets.forEach((el) => el.classList.add('in-view'));
   }
 </script>
+
+<!-- Interactive 3D viewer for the SMA Robotic Fish model (nose/body/tail as
+     separate, independently-colored parts) with a toggle for an exploded
+     assembly view. Needs the /vendor and /models folders alongside this file. -->
+<script type="module" src="viewer.js"></script>
 
 </body>
 </html>
