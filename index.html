@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joel Etchri — Mechanical Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Loads the <model-viewer> web component used in the "Lifting Device" section below.
+     Harmless to leave in even before you add a model file. -->
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<div id="scroll-bar"></div>
+
+<header>
+  <div class="logo"><span class="dot"></span> ETCHRI.DEV</div>
+  <nav>
+    <a href="#experience">Experience</a>
+    <a href="#robotic-fish">Robotic Fish</a>
+    <a href="#solar-table">Solar Table</a>
+    <a href="#lifting-device">Lifting Device</a>
+    <a href="#more-projects">Projects</a>
+    <a href="#photos">Photos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" style="border-bottom:none;" data-reveal>
+    <div class="hero-name">JOEL<span class="sep"></span>ETCHRI</div>
+    <div class="hero-tagline" data-reveal-child style="--d:140ms;">mechanical engineer</div>
+  </section>
+
+  <!-- ══ EXPERIENCE ══ -->
+  <section id="experience" data-reveal>
+    <div class="section-label">// 01</div>
+    <div class="section-heading">Experience</div>
+    <div class="exp-grid">
+      <div class="exp-row" data-reveal-child style="--d:0ms;">
+        <div class="exp-tile">PH</div>
+        <div>
+          <div class="exp-role-title">Parker Hannifin</div>
+          <div class="exp-role-sub">Manufacturing Engineering Intern</div>
+          <div class="exp-role-meta"><span class="status-live">Current</span><span>Corona, CA</span></div>
+        </div>
+      </div>
+      <div class="exp-row" data-reveal-child style="--d:70ms;">
+        <div class="exp-tile">JBS</div>
+        <div>
+          <div class="exp-role-title">JBS Foods</div>
+          <div class="exp-role-sub">Maintenance Intern</div>
+          <div class="exp-role-meta"><span>[Dates]</span><span>[City, State]</span></div>
+        </div>
+      </div>
+      <div class="exp-row" data-reveal-child style="--d:130ms;">
+        <div class="exp-tile">USC</div>
+        <div>
+          <div class="exp-role-title">University of Southern California</div>
+          <div class="exp-role-sub">B.S. Mechanical Engineering</div>
+          <div class="exp-role-meta"><span>Senior · Class of 2027</span><span>Los Angeles, CA</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SMA ROBOTIC FISH ══ -->
+  <section id="robotic-fish" data-reveal>
+    <div class="section-label">// 02 · project</div>
+    <div class="section-heading">SMA Robotic Fish <span class="muted">· biomimetic actuator design</span></div>
+    <div class="section-sub">Proposal · University of Southern California</div>
+
+    <div class="stat-row">
+      <div class="stat-cell" data-reveal-child style="--d:0ms;">
+        <div class="stat-cap">Body length</div>
+        <div class="stat-num">40<span class="unit">cm</span></div>
+      </div>
+      <div class="stat-cell" data-reveal-child style="--d:60ms;">
+        <div class="stat-cap">Target swim speed</div>
+        <div class="stat-num">0.2<span class="unit">m/s</span></div>
+        <div class="stat-label">0.5 body lengths / s</div>
+      </div>
+      <div class="stat-cell" data-reveal-child style="--d:110ms;">
+        <div class="stat-cap">Actuator</div>
+        <div class="stat-num">Nitinol</div>
+        <div class="stat-label">Shape memory alloy</div>
+      </div>
+    </div>
+
+    <div class="spec-table">
+      <div class="spec-row" data-reveal-child style="--d:0ms;">
+        <div class="spec-key">Actuation</div>
+        <div class="spec-val">Parallel-bundled Nitinol wire actuators, producing large-amplitude caudal-fin motion.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:50ms;">
+        <div class="spec-key">Spine</div>
+        <div class="spec-val">Passive leaf-spring (spring steel) spine for elastic recovery between actuation cycles.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:90ms;">
+        <div class="spec-key">Testing plan</div>
+        <div class="spec-val">Stationary thrust testing, video-based tail displacement and velocity measurement, power consumption / cost-of-transport evaluation against prior small-scale SMA fish.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:120ms;">
+        <div class="spec-key">Objective</div>
+        <div class="spec-val">Determine whether scaling up an SMA-driven platform can exceed 0.2 m/s forward swimming speed while keeping SMA's mechanical simplicity and silent operation.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ARA SOLAR TABLE ══ -->
+  <section id="solar-table" data-reveal>
+    <div class="section-label">// 03 · project</div>
+    <div class="section-heading">ARA Solar Table <span class="muted">· campus power system</span></div>
+    <div class="section-sub">University of Southern California</div>
+
+    <div class="spec-table">
+      <div class="spec-row" data-reveal-child style="--d:0ms;">
+        <div class="spec-key">What</div>
+        <div class="spec-val">A solar-powered outdoor table for campus use, built around a 48V DC power architecture.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:50ms;">
+        <div class="spec-key">Deliverables</div>
+        <div class="spec-val">Presentation slides, SVG diagrams, and cost comparisons for the design.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:90ms;">
+        <div class="spec-key">Manufacturing partner</div>
+        <div class="spec-val">Evaluated EnerFusion Inc. as a potential manufacturing partner, including a dedicated manufacturer slide.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PARKER HANNIFIN LIFTING DEVICE ══ -->
+  <section id="lifting-device" data-reveal>
+    <div class="section-label">// 04 · project</div>
+    <div class="section-heading">Lifting Device <span class="accent">· thread roller heads</span></div>
+    <div class="section-sub">ENGR 395A · Parker Hannifin, Hydraulic Actuator Division, Corona, CA</div>
+
+    <div class="viewer-wrap">
+      <!-- Once you have a .glb/.gltf export of the lifting device, drop it in a /models folder
+           and uncomment the line below (then delete the .viewer-note div). -->
+      <!-- <model-viewer src="models/lifting-device.glb" camera-controls auto-rotate shadow-intensity="1" style="background:transparent;"></model-viewer> -->
+      <div class="viewer-note">Interactive 3D model placeholder — export your CAD model as .glb (Siemens NX → STEP → convert, or export directly if your CAD tool supports glTF) and I'll wire it in here with rotate/zoom controls.</div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-cell" data-reveal-child style="--d:0ms;">
+        <div class="stat-cap">Potential rollout</div>
+        <div class="stat-num">10<span class="unit">facilities</span></div>
+      </div>
+    </div>
+
+    <div class="spec-table">
+      <div class="spec-row" data-reveal-child style="--d:0ms;">
+        <div class="spec-key">Application</div>
+        <div class="spec-val">Custom steel hook lifting devices for thread roller heads.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:50ms;">
+        <div class="spec-key">Status</div>
+        <div class="spec-val">Tool design under evaluation for plant-wide rollout across the company's 10 facilities.</div>
+      </div>
+      <div class="spec-row" data-reveal-child style="--d:90ms;">
+        <div class="spec-key">Documentation</div>
+        <div class="spec-val">Full internship technical report completed for ENGR 395A.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MORE PROJECTS ══ -->
+  <section id="more-projects" data-reveal>
+    <div class="section-label">// 05</div>
+    <div class="section-heading">More Projects</div>
+    <div class="more-grid">
+      <div class="more-row" data-reveal-child style="--d:0ms;">
+        <div class="more-title">Trumpet Mouthpiece Design Study</div>
+        <div class="more-desc">Senior project investigating how mouthpiece geometry and material (3D-printed vs. brass-machined) affect airflow behavior and acoustic performance. [Methodology and findings — add once finalized.]</div>
+        <div class="more-tags"><span>Acoustics</span><span>3D Printing</span><span>Senior Design</span></div>
+      </div>
+      <div class="more-row" data-reveal-child style="--d:60ms;">
+        <div class="more-title">Stack-Off Loop Organiser</div>
+        <div class="more-desc">A tool built using Excel, Python, AutoCAD, and BoxLogix. [Add a sentence on the specific problem it solved.]</div>
+        <div class="more-tags"><span>Excel</span><span>Python</span><span>AutoCAD</span><span>BoxLogix</span></div>
+      </div>
+      <div class="more-row" data-reveal-child style="--d:110ms;">
+        <div class="more-title">Legged Robot Impact Attenuation</div>
+        <div class="more-desc">Group study of impact attenuation in a legged robot using open-loop servo trajectories. Contributed the discussion, conclusions, and research sections of the team's executive summary and presentation.</div>
+        <div class="more-tags"><span>Robotics</span><span>Servo Control</span></div>
+      </div>
+      <div class="more-row" data-reveal-child style="--d:150ms;">
+        <div class="more-title">Go-Kart Steering Design</div>
+        <div class="more-desc">Kinematic design work on a go-kart steering system in Siemens NX — troubleshot kinematic assembly constraints to get the steering geometry working correctly.</div>
+        <div class="more-tags"><span>Siemens NX</span><span>Kinematics</span></div>
+      </div>
+      <div class="more-row" data-reveal-child style="--d:185ms;">
+        <div class="more-title">Materials Testing of Brass and Aluminum</div>
+        <div class="more-desc">MASC 310 research poster covering tensile, shear, and Vickers hardness testing of brass and aluminum, built from the lab's own data.</div>
+        <div class="more-tags"><span>Materials Science</span><span>Mechanical Testing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PHOTOS ══ -->
+  <section id="photos" data-reveal>
+    <div class="section-label">// 06</div>
+    <div class="section-heading">Photos</div>
+    <div class="photo-grid">
+      <div class="photo-block" data-reveal-child style="--d:0ms;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+      <div class="photo-block" data-reveal-child style="--d:50ms;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+      <div class="photo-block" data-reveal-child style="--d:90ms;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+      <div class="photo-block" data-reveal-child style="--d:120ms;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact" style="border-bottom:none;" data-reveal>
+    <div class="section-label">// 07</div>
+    <div class="section-heading">Contact</div>
+    <div class="contact-panel">
+      <div style="display:flex; align-items:center; gap:24px;">
+        <img src="logos/headshot.jpg" alt="Joel Etchri" style="width:72px; height:72px; border-radius:8px; object-fit:cover; border:1px solid var(--rule);">
+        <div class="contact-name">joel etchri</div>
+      </div>
+      <div class="contact-links">
+        <a class="contact-btn" href="https://www.linkedin.com/in/joeletchri/" target="_blank">LinkedIn <span>↗</span></a>
+        <a class="contact-btn" href="mailto:etchri@usc.edu">Email <span>↗</span></a>
+        <a class="contact-btn" href="Joel_Etchri_Resume.pdf" download>Resume <span>↓</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Joel Etchri</span>
+  <span>(323) 717-4827</span>
+</footer>
+
+<script>
+  // Scroll progress bar — bound directly to scroll position, no easing/transition,
+  // so it never lags a frame behind the user's own scrolling.
+  const bar = document.getElementById('scroll-bar');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = scrolled + '%';
+  }, { passive: true });
+
+  // Scroll-reveal: each [data-reveal] section (and the hero, visible on load)
+  // fades/rises in once when it enters the viewport. Children with
+  // [data-reveal-child] carry their own hand-tuned --d delay so the group
+  // reads as one cascading wave rather than firing all at once.
+  const revealTargets = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealTargets.forEach((el) => io.observe(el));
+  } else {
+    revealTargets.forEach((el) => el.classList.add('in-view'));
+  }
+</script>
+
+</body>
+</html>
